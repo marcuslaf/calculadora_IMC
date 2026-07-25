@@ -1,85 +1,30 @@
-# 📊 Calculadora de IMC em Java
+# Calculadora de IMC em Java
+# BMI Calculator in Java
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Nível-Iniciante-blue?style=for-the-badge"/>
-</p>
+**Aplicação Java para cálculo do Índice de Massa Corporal (IMC) com classificação de acordo com a OMS. Ideal para demonstrar lógica condicional e entrada de dados pelo usuário.**
 
----
-
-## 🧠 Sobre o projeto
-
-Este projeto é uma aplicação simples desenvolvida em **Java** que calcula o **Índice de Massa Corporal (IMC)** com base nos dados fornecidos pelo usuário e exibe o resultado em uma interface gráfica utilizando `JOptionPane`.
-
-O objetivo principal é praticar conceitos fundamentais da linguagem, como entrada de dados, cálculos matemáticos, estruturas condicionais e formatação de saída.
+**Java application for calculating Body Mass Index (BMI) with WHO classification. Ideal for demonstrating conditional logic and user input handling.**
 
 ---
 
-## ⚙️ Funcionalidades
+## Tecnologias | Technologies
 
-✔ Entrada de dados via interface gráfica (`JOptionPane`)  
-✔ Cálculo automático do IMC  
-✔ Classificação com base na tabela padrão  
-✔ Resultado formatado com duas casas decimais  
-✔ Exibição do resultado em janela pop-up  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 
----
+## Funcionalidades | Features
 
-## 📐 Fórmula do IMC
-
-
-IMC = peso / (altura * altura)
-
+- Cálculo de IMC | BMI calculation
+- Classificação OMS | WHO classification
+- Interface de console | Console interface
 
 ---
 
-## 📋 Tabela de Classificação
+## Autor | Author
 
-| IMC              | Classificação                  |
-|------------------|--------------------------------|
-| < 18.5           | Abaixo do peso                |
-| 18.5 – 24.9      | Peso ideal                    |
-| 25 – 29.9        | Sobrepeso                     |
-| 30 – 34.9        | Obesidade Grau I             |
-| 35 – 39.9        | Obesidade Grau II            |
-| ≥ 40             | Obesidade Grau III           |
+**Marcus Lafaiete** — [@marcuslaf](https://github.com/marcuslaf)
 
 ---
 
-## 🖥️ Tecnologias utilizadas
-
-- Java
-- Swing (`JOptionPane`)
-- `Locale`
-- `String.format`
-
----
-
-## 📁 Estrutura do projeto
-
-
-programa/
-└── Main.java
-
-
----
-
-## ▶️ Como executar o projeto
-
-### 🔹 1. Compilar
-
-```bash
-javac programa/Main.java
-🔹 2. Executar
-java programa.Main
-💻 Exemplo de uso
-
-Entrada:
-
-Peso: 70
-Altura: 1.75
-
-Saída:
-
-IMC do usuário é 22.86: Peso ideal
+<div align="center">
+  <img src="https://img.shields.io/badge/status-conclu%C3%ADdo-success?style=for-the-badge"/>
+</div>
